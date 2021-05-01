@@ -226,4 +226,5 @@ Finally, order the tasks using the selected method and print out the tasks in or
 			
 		}
 	}
+}
 ```
