@@ -10,15 +10,15 @@ export OMP_NUM_THREADS=4 （the number can be any number of threads that are ava
 
 Then build the code with:
 
-gcc -fopenmp order.c main.c -o order-recur-penalized.exe -lm
+gcc -fopenmp order.c main.c -o order-time-importance.exe -lm
 
 or:
 
-gcc -fopenmp Task_order_3.c -o order-recur-penalized.exe -lm
+gcc -fopenmp Task_order_1.c -o order-time-importance.exe -lm
 
 The generated executive can be executed by the command:
 
-./ order-recur-penalized.exe
+./ order-time-importance.exe
 
 ```C
 	#pragma omp parallel
