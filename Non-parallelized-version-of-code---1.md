@@ -5,9 +5,13 @@ The non-parallelized version of code is built simply with the gcc compiler, with
 ## order-time-importance
 
 For this module, it is assumed that each type of task will only have a chance to appear at the beginning of the execution. The tasks are not weighed by any form of the reward/penalty function. This module is a simple example that the other modules will build upon. The program consists of three parts: order.h, order.c, and main.c. These three programs are also organized into a single program: Task_order_1.c. Therefore, it can be build in two ways in the Linux platform:
+
 gcc order.c main.c -o order-time-importance.exe -lm
+
 or:
+
 gcc Task_order_1.c -o order-time-importance.exe -lm 
+
 
 The -lm flag indicates linking to the math library in C. Although the math.h file is already included, the program still needs to link to the math library in order to be successfully built.
 
