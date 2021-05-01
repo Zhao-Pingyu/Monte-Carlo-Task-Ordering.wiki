@@ -63,7 +63,7 @@ void Importance(struct Task *t, float u, float avg_impt, float b){
 }
 
 /* the function for calculating the penalty of a task according to the time */
-/* the penalty function is y=x^2, centered at the deadline */
+/* the time function is y=-t^2, centered at the deadline, and the penalty of a task is the derivative of the time function multiplied by the importance of the task*/
 float penalty(float time, float time_task, float deadline){
 	return 2*(deadline-time_task-time);
 }
@@ -80,7 +80,7 @@ The main.c file executes the program. First, it asks the user to input the numbe
 
 int main() {
  
-	int n;
+    int n;
     /* Enter the number of task types */
     printf("Please enter the number of task types:\n");
     scanf("%d",&n); /* store the number of task types in the variable n */
