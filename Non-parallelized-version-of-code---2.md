@@ -259,3 +259,5 @@ The list of tasks is performed in the order of :
 2. task type 1
 3. task type 0
 ```
+
+We can see that important tasks tend to get executed first.
