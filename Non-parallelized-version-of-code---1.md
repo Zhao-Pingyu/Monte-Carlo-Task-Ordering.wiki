@@ -1,6 +1,6 @@
 # Non-parallelized version of code
 
-The non-parallelized version of code is built simply with the gcc compiler, without any parallelization. There are three sub-programs written for different purposes.
+The non-parallelized version of code is built simply with the gcc compiler, without any parallelization.
 
 ## order-time-importance
 
