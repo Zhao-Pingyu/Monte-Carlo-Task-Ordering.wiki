@@ -2,13 +2,19 @@
 The parallelization of code is performed using OpenMP. The parallelized code performs the same task as the non-parallelized version. The parts of code that print out something cannot be parallelized with OpenMP, or else the same thing will be printed out multiple times. There is little in the code that can get parallelized, in this version, only part of the code that performs the ordering of the tasks is parallelized. The parallelized part is placed into brackets under the line "#pragma omp parallel".
 
 To build the code, first execute the line:
+
 export OMP_NUM_THREADS=4 （the number can be any number of threads that are available)
+
 Then build the code with:
+
 gcc -fopenmp order.c main.c -o order-recur-penalized.exe -lm
+
 or:
+
 gcc -fopenmp Task_order_3.c -o order-recur-penalized.exe -lm
 
 The generated executive can be executed by the command:
+
 ./ order-recur-penalized.exe
 
 ```C
