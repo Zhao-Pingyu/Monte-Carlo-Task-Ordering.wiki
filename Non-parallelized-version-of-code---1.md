@@ -87,7 +87,7 @@ The main.c file executes the program. First, it asks the user to input the numbe
 
 int main() {
  
-	int n;
+    int n;
     /* Enter the number of task types */
     printf("Please enter the number of task types:\n");
     scanf("%d",&n); /* store the number of task types in the variable n */
@@ -98,7 +98,7 @@ int main() {
     float avg_impt[n]; // for every type of task, the averge importance
     float prob[n]; // for every type of task, the probability of appearing 
     int i,j,k; // variable counters
-	int deadline; // the deadline indicates the number of hours after the tasks appear  
+    int deadline; // the deadline indicates the number of hours after the tasks appear  
 	 
     struct Task Task_array[n];
     
@@ -298,3 +298,5 @@ The list of tasks is performed in the order of :
 3. task type 3
 4. task type 1
 ```
+
+In this example, task type 2 does not appear, so its importance and time for completion are zero. We can see that the tasks are indeeded ordered from shortest to longest.
